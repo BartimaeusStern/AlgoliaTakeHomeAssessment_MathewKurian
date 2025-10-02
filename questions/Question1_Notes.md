@@ -10,6 +10,9 @@ algolia login
 algolia indices clear YOUR_INDEX_NAME
 algolia indices delete YOUR_INDEX_NAME
 
+Documentation Links:
 CLI Documentation Link: https://www.algolia.com/doc/tools/cli/get-started
+
 Delete Index Command: https://www.algolia.com/doc/tools/cli/commands/indices/delete
+
 Clear Index Command: https://www.algolia.com/doc/tools/cli/commands/indices/clear
